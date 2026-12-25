@@ -3,12 +3,8 @@ import cv2
 import torch
 from ultralytics import YOLO
 
-# ==================== KONFIGURASI ====================
-# Ganti path ini ke lokasi best.pt hasil ekstrak dari Colab
-# Uji satu per satu: pertama yolov8n, lalu yolov8s untuk catat FPS keduanya
 MODEL_PATH = r"C:\Users\USER\Downloads\hasil_daun\baseline_yolov8n\weights\best.pt"
 
-# Sumber video: 0 = webcam laptop/PC, atau ganti ke path video misal r"uji_daun.mp4"
 SOURCE = 0
 
 # Ambang deteksi (atur saat uji lapangan agar tidak banyak false positive / kedip)
