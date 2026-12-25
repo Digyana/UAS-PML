@@ -1,0 +1,8 @@
+train: c:\Users\USER\Downloads\ddaun\train\images
+val: c:\Users\USER\Downloads\ddaun\valid\images
+test: c:\Users\USER\Downloads\ddaun\test\images
+nc: 2
+names:
+- daun_hijau
+- daun_kering
+path: c:\Users\USER\Downloads\ddaun

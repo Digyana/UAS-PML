@@ -1,0 +1,18 @@
+# Abaikan folder local
+local/
+
+# Python & virtual environment
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# File sistem OS
+.DS_Store
+Thumbs.db
+desktop.ini
