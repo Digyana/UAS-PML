@@ -2,7 +2,7 @@
 
 Proyek Akhir (UAS) Mata Kuliah **Pembelajaran Mesin Lanjut (ECS60233)**  
 Departemen Teknik Komputer, Fakultas Teknologi Informasi, Universitas Andalas  
-**Dosen Pengampu:** Yoan Purbolingga, M.T.
+**Dosen Pengampu:** Yoan Purbolingga, S.Tr.T, M.T.
 
 ## Anggota Kelompok
 | No | Nama | NIM | Fokus Kontribusi |
